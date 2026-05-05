@@ -1,0 +1,27 @@
+# Python
+backend/venv/
+backend/**/__pycache__/
+backend/**/*.py[cod]
+
+# Database
+backend/*.db
+backend/**/*.db
+backend/data/
+
+# Uploads (Para preservar estrutura do diretório)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Ambiente
+.env
+*.env
+
+# OS / IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
